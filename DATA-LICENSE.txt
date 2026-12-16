@@ -2,3 +2,5 @@ Derived timetable: Open Data Commons Open Database License 1.0
 https://opendatacommons.org/licenses/odbl/1-0/
 Source: https://www.data.gov.uk/dataset/c3ca6469-7955-4a57-8bfc-58ef2361b797/gm-public-transport-schedules-gtfs
 Contains Transport for Greater Manchester data. Contains OS data © Crown copyright and database right 2025. Contains public sector information licensed under the Open Government Licence v3.0. © OpenStreetMap contributors.
+
+Places: OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright. Derived places database: places.json.
